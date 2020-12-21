@@ -6,36 +6,36 @@ Commands use the ? prefix and can only be used in server channels, not as direct
 ## Commands
 
 ### Any user
-* ?hello
+* `?hello`
 
 Greets user.
 
-* ?apple
+* `?apple`
 
 Displays the list and image (if available) of the next Golden Apple.
 
-* ?royal
+* `?royal`
 
 Displays the list and image (if available) of the Next Royal Style.
 
-* ?hair, ?face
+* `?hair, ?face`
 
 Displays the list and image (if available) of the Next Royal Hair/Face
 
-* ?event <initials>
+* `?event <initials>`
 
 Empty initials will display the list of scheduled events/packages. Appending the initials of an event to the command will list any additional information (if available).
 
-* ?codeword
+* `?codeword`
 
 Link to monthly update sheets (if available)
 
 ### Admins/Moderators
-* ?start
+* `?start`
 
 Initializes the bot by letting it check if it has required permissions in at least one channel in the server.
 
-* ?deletemsg
+* `?deletemsg`
 
 Deletes the most recent 50 messages from the channel that the command was used.
 
