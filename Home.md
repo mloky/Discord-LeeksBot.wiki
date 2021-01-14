@@ -8,7 +8,7 @@ Commands use the ? prefix and can only be used in server channels, not as direct
 ### Admins/Moderators
 * `?start`
 
-Use after inviting the bot into server. Initializes the bot by letting it check if it has required permissions in at least one channel in the server. Bot will not respond to other commands unless this command has been used by any admin/moderator of server
+Use after inviting the bot into server. Initializes the bot by letting it check if it has required permissions in at least one channel in the server. Bot will not respond to other commands unless this command has been used by any admin/moderator of server and the bot has verified that it can work in at least one channel. This serves as a temporary measure for admins/moderators to set up channel permissions before actual usage while the bot is in the server.
 
 * `?deletemsg`
 
