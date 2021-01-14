@@ -5,6 +5,17 @@ Commands use the ? prefix and can only be used in server channels, not as direct
 
 ## Commands
 
+### Admins/Moderators
+* `?start`
+
+Use after inviting the bot into server. Initializes the bot by letting it check if it has required permissions in at least one channel in the server. Bot will not respond to other commands unless this command has been used by any admin/moderator of server
+
+* `?deletemsg`
+
+Deletes the most recent 50 messages from the channel that the command was used.
+
+***
+
 ### Any user
 * `?hello`
 
@@ -29,16 +40,5 @@ Empty initials will display the list of scheduled events/packages. Appending the
 * `?codeword`
 
 Link to monthly update sheets (if available)
-
-### Admins/Moderators
-* `?start`
-
-Initializes the bot by letting it check if it has required permissions in at least one channel in the server.
-
-* `?deletemsg`
-
-Deletes the most recent 50 messages from the channel that the command was used.
-
-***
 
 More features are coming soon!
